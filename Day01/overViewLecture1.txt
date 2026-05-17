@@ -1,0 +1,20 @@
+What is Web?
+How to Work Web?
+
+Two Type Of Web:
+1: Webiste -- and it's a Static Web mean's this Read and Veiw Only Web max Interaction.
+2: Web Apllication  -- and it's a Dynamic Web mean's this User Interaction Web Mean's Upload many this Send Data (Example) Linkedin , Feacbook. 
+
+Which thing Build a Proper Web Application?
+1: Front-End / UI -- Using = HTML/CSS/JS/React and More.
+2: Back-End / Brain of Web Application -- Using = Node.js and More .
+3: Data Base Using = MongoDB and More.
+
+and this 3 thing We Be a FullStack Web Devloper.
+
+And Now We Learn :
+MERN Stack Devlopment :
+M = MongoDB   Use For = DataBase
+E = ExpresJS Use For = BackEnd
+R = ReactJS Use For = FrontEnd
+N = NodeJS  Use For = BackEnd
