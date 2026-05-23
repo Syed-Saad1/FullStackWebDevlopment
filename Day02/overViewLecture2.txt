@@ -1,0 +1,107 @@
+How to Work Network?
+A network is just a system where multiple devices (computers, phones, servers) are connected so they can share data.
+
+When you send a message, open a website, or watch a video, your device is communicating through a network.
+Which types Of Network?
+1. LAN (Local Area Network)
+
+This is a small network in a limited area.
+
+Example: Home WiFi, school computer lab, office
+Fast speed
+Low distance (same building or nearby)
+
+👉 Your mobile connected to WiFi at home = LAN
+
+2. MAN (Metropolitan Area Network)
+
+This covers a larger area like a city.
+
+Example: Internet provided in a city by cable companies or ISP networks
+Connects multiple LANs together
+
+👉 Karachi internet infrastructure in one region = MAN concept
+
+3. WAN (Wide Area Network)
+
+This is a very large network that connects countries and continents.
+
+Example: The Internet itself
+Slow compared to LAN, but very large coverage
+
+👉 Banks, global companies, and the internet use WAN
+
+🌍 Internet (Global System)
+
+The Internet is the biggest WAN in the world.
+
+It connects millions of networks together using cables, satellites, and routers.
+
+Internet GLobal System.
+Learn WWW World Wide Web.
+The World Wide Web (WWW) is NOT the internet itself.
+
+It is a system of websites and pages you access using a browser.
+
+Websites (Google, YouTube, Facebook)
+Pages linked with hyperlinks
+Uses HTTP/HTTPS protocol
+
+👉 Internet = road network
+👉 WWW = cars and shops on that road
+
+Learn About IP Address?
+An IP Address is like your device’s home address on the internet.
+
+Example:
+
+192.168.1.1 (local network)
+142.250.190.78 (Google server)
+
+Without IP:
+👉 data would not know where to go
+
+
+Learn About Browser and BrowserEngine.
+A browser is an app you use to open websites.
+
+Examples:
+
+Chrome
+Firefox
+Edge
+
+👉 It shows web pages in readable form.
+
+⚙️ Browser Engine
+
+This is the internal system that makes the browser work.
+
+It:
+
+Reads website code (HTML, CSS, JavaScript)
+Converts it into visible pages
+
+Example engines:
+
+Blink (Chrome, Edge)
+Gecko (Firefox)
+
+👉 You don’t see it, but it powers everything.
+
+Learn About Clients and Server System.
+This is the most important concept in networking.
+
+🧑‍💻 Client
+Your device (mobile, laptop)
+Sends requests
+
+Example:
+👉 You open YouTube = client asks for data
+
+🖥️ Server
+Powerful computer
+Stores data and responds
+
+Example:
+👉 YouTube server sends video to you
